@@ -1,0 +1,16 @@
+{
+  "name": "ask-vazen",
+  "displayName": "Ask Vazen",
+  "description": "Ask questions about the retail data in your Vazen account.",
+  "author": {
+    "name": "Vazen",
+    "url": "https://www.vazen.com",
+    "email": "support+ask@vazen.com"
+  },
+  "homepage": "https://www.vazen.com/platform/ask-vazen",
+  "repository": "https://github.com/vazen/ask-vazen-claude-plugin",
+  "documentationUrl": "https://docs.vazen.com/ask/connect-claude",
+  "supportUrl": "https://docs.vazen.com/help",
+  "privacyPolicyUrl": "https://www.vazen.com/privacy#ask-vazen",
+  "termsOfServiceUrl": "https://www.vazen.com/terms/ask-vazen"
+}
