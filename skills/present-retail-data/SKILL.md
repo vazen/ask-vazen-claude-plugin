@@ -16,12 +16,12 @@ name a week, follow that.
 
 ## Numbers
 
-- Money takes its currency sign and thousands separators. Show pence for prices
-  and for amounts under £100, such as £4.25, and whole pounds above that, such
-  as £4,300.
-- From £10,000 up, amounts in sentences and on chart axes take three significant
-  figures with a lower-case k or m, such as £45.6k and £1.23m. Tables keep whole
-  pounds, such as £1,234,567.
+- Money takes the sign of the data's currency, such as £ or $, and thousands
+  separators. Show two decimal places for prices and for amounts under 100, such
+  as £4.25, and none above that, such as £4,300.
+- From 10,000 up, amounts in sentences and on chart axes take three significant
+  figures with a lower-case k or m, such as $45.6k and £1.23m. Tables keep whole
+  amounts, such as $1,234,567.
 - Percentages and shares take one decimal place, such as 80.3%.
 - A change always carries its sign, such as +2.4% or -1.1%.
 - The gap between two shares is in points, never per cent, such as +1.2 pts.
