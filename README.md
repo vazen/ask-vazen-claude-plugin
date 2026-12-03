@@ -2,8 +2,8 @@
 
 Ask Vazen brings conversational analytics to Claude. Category and insights teams
 ask in plain English and get answers from their retail data on the Vazen AI
-Platform: shelf space, sales and fixture plans, down to the fixture and up to
-the estate.
+Platform: shelf, sales and shopper data, down to the fixture and up to the
+estate.
 
 This plugin connects Claude to Ask Vazen and adds a skill,
 `present-retail-data`, so Claude presents figures the same way every time:
@@ -19,8 +19,10 @@ your account.
 
 ## Use it
 
-Install the plugin, and sign in to Vazen when Claude asks. Then ask a question,
-such as "Which products are under-spaced or over-spaced for what they sell?"
+Install the plugin, then connect Ask Vazen and sign in with your Vazen account:
+in Claude, on the plugin's **Connectors** tab; in Claude Code, with `/mcp`. Then
+ask a question, such as "Which products are under-spaced or over-spaced for what
+they sell?"
 
 ## What it sends
 

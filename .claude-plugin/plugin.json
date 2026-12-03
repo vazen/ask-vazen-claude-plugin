@@ -1,7 +1,7 @@
 {
   "name": "ask-vazen",
   "displayName": "Ask Vazen",
-  "description": "Ask questions about the retail data in your Vazen account.",
+  "description": "Conversational analytics on your Vazen retail data: shelf, sales and shopper data.",
   "author": {
     "name": "Vazen",
     "url": "https://www.vazen.com",
