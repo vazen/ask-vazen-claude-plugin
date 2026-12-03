@@ -26,9 +26,8 @@ such as "Which products are under-spaced or over-spaced for what they sell?"
 
 The plugin connects to `https://mcp.vazen.com/api/mcp`. You sign in with your
 own Vazen account, so Ask Vazen sees only the data you can see in Vazen, and
-every query is logged. It doesn't change your data in Vazen. Vazen receives the
-requests Claude makes for data, not your conversation. Feedback you agree to
-send includes the question you asked.
+every query is logged. Vazen receives the requests Claude makes for data, not
+your conversation. Feedback you agree to send includes the question you asked.
 
 Answers are written by Claude from your Vazen data. Check a figure in Vazen
 before you act on it, and report a wrong answer to
