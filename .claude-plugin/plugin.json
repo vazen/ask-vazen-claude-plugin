@@ -1,5 +1,6 @@
 {
   "name": "ask-vazen",
+  "version": "1.0.0",
   "displayName": "Ask Vazen",
   "description": "Conversational analytics on your Vazen retail data: shelf, sales and shopper data.",
   "author": {

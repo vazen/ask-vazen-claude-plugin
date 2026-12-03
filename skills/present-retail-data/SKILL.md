@@ -1,11 +1,6 @@
 ---
 name: present-retail-data
-description:
-  Sets how to present retail figures. Covers money, percentages, shares and
-  counts, chart colours and layout, and naming the source. Use whenever an
-  answer reports sales, space, share or shopper figures, or draws a chart or
-  table.
-owner: support+ask@vazen.com
+description: Sets how to present retail figures. Covers money, percentages, shares and counts, chart colours and layout, and naming the source. Use whenever an answer reports sales, space, share or shopper figures, or draws a chart or table.
 ---
 
 # Present Retail Data
